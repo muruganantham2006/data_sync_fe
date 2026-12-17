@@ -1,0 +1,9 @@
+{
+  "name": "switchboard-react-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix switchboard-react run dev",
+    "build": "npm --prefix switchboard-react run build",
+    "preview": "npm --prefix switchboard-react run preview"
+  }
+}
